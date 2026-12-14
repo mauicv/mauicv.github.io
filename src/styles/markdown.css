@@ -76,3 +76,25 @@
     background: none;
     padding: 0;
 }
+
+.markdown-content .table-wrapper {
+    overflow-x: auto;
+    margin-bottom: 16px;
+}
+
+.markdown-content table {
+    border-collapse: collapse;
+    font-size: 0.875rem;
+}
+
+.markdown-content th,
+.markdown-content td {
+    border: 1px solid #cbd5e0;
+    padding: 6px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.markdown-content th {
+    font-weight: 600;
+}

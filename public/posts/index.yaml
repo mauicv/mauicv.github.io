@@ -183,3 +183,11 @@
   topic: robotics-and-rl
   excerpt: >
     This post is about my effort to get a robot I built to walk. I set out with the goal of just wanting it to walk across a "small" room, and technically I succeeded, but as usual there is a huge gap between what...
+- id: 24
+  image: /posts/world-models-with-xpbd-priors/walk.webp
+  title: World Models with XPBD Priors
+  url: world-models-with-xpbd-priors
+  date: '2026-12-12'
+  topic: physics/machine-learning
+  excerpt: >
+    ...
